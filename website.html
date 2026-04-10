@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shambhavi Sinha | Personal Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="website.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="#home">Shambhavi</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Aspiring Developer</p>
+        <h1>Building clean, creative, and responsive web experiences.</h1>
+        <p class="hero-text">
+          I am Shambhavi Sinha, a student who enjoys Java, front-end design, and turning ideas into simple,
+          thoughtful digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#contact">Contact Me</a>
+          <button class="secondary-btn" id="themeButton" type="button">Change Accent</button>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>Quick Snapshot</h2>
+        <ul>
+          <li>Focused on HTML, CSS, JavaScript, and Java</li>
+          <li>Interested in problem-solving and creative design</li>
+          <li>Learning responsive layout and DOM interactivity</li>
+        </ul>
+      </aside>
+    </section>
+  </header>
+
+  <main>
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About Me</p>
+        <h2>A simple introduction</h2>
+      </div>
+      <div class="about-grid">
+        <article class="panel">
+          <h3>Who I Am</h3>
+          <p>
+            I enjoy combining logic and creativity through programming. My current learning path includes semantic HTML,
+            modern CSS layouts, and JavaScript for interactive user experiences.
+          </p>
+        </article>
+        <article class="panel">
+          <h3>What I Value</h3>
+          <p>
+            I like websites that feel clear, welcoming, and easy to use on both desktop and mobile devices.
+            I also enjoy learning by building projects step by step.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools I am growing with</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">HTML</article>
+        <article class="skill-card">CSS</article>
+        <article class="skill-card">JavaScript</article>
+        <article class="skill-card">Java</article>
+        <article class="skill-card">Responsive Design</article>
+        <article class="skill-card">DOM Manipulation</article>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading">
+        <p class="eyebrow">Learning Journey</p>
+        <h2>Practice overview</h2>
+      </div>
+      <div class="table-wrap panel">
+        <table>
+          <caption>Current topics and practice focus</caption>
+          <thead>
+            <tr>
+              <th>Area</th>
+              <th>Topics</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML</td>
+              <td>Tags, forms, tables, semantic elements</td>
+              <td>Practicing</td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>Colors, fonts, spacing, flexbox, grid</td>
+              <td>Improving</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Variables, functions, arrays, DOM manipulation</td>
+              <td>Exploring</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>Let&apos;s connect</h2>
+      </div>
+      <div class="contact-layout">
+        <article class="panel contact-copy">
+          <h3>Why this page was built</h3>
+          <p>
+            This landing page demonstrates semantic structure, responsive styling, transitions, a table,
+            and JavaScript-based form validation in one beginner-friendly project.
+          </p>
+          <button class="secondary-btn" id="greetButton" type="button">Show Welcome Message</button>
+          <p class="message-box" id="welcomeMessage" aria-live="polite"></p>
+        </article>
+
+        <form class="panel contact-form" id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+          <button class="primary-btn submit-btn" type="submit">Submit</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Shambhavi Sinha. Created as a responsive personal webpage task.</p>
+  </footer>
+
+  <script src="website.js"></script>
+</body>
+</html>
